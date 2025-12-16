@@ -309,7 +309,7 @@ My implementation is shared for educational purposes.
 ## 👨‍💻 Author
 
 **Manabendu Karfa**
-- GitHub: [@yourusername](https://github.com/Manabendu-ai)
+- GitHub: [@Manabendu-ai](https://github.com/Manabendu-ai)
 - CS50 Student
 - Project: Tic-Tac-Toe (Week 0 - Search)
 
